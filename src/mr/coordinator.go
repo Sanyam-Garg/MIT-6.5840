@@ -6,6 +6,7 @@ import "os"
 import "net/rpc"
 import "net/http"
 
+// new comment bete
 
 type Coordinator struct {
 	// Your definitions here.
